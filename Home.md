@@ -300,3 +300,21 @@ implementing mature IT governance  planning and operating processes  including C
 012-25-03-00-01-3205-00,Department of Labor,Departmental Management ,OASAM - DOL-Document Management/Records Management (DM/RM),To establish an enterprise-wide electronic record and document management system. To efficiently and effectively manage mission critical information and records in compliance with the Federal Records Act  NARA guidance  E-Gov Act  and the E-Records PPI.,0.189000,1.277000,8.004000,0.189000,1.277000,7.354000,0.000000,0.000000,0.650000,Document Management
 012-2
 
+DATE	BANK DISCOUNT	COUPON EQUIVALENT	BANK DISCOUNT	COUPON EQUIVALENT	BANK DISCOUNT	COUPON EQUIVALENT	BANK DISCOUNT	COUPON EQUIVALENT	BANK DISCOUNT	COUPON EQUIVALENT
+06/03/19	2.32	2.36	2.31	2.36	2.30	2.35	2.24	2.30	2.06	2.13
+06/04/19	2.30	2.34	2.31	2.36	2.30	2.35	2.23	2.29	2.06	2.13
+06/05/19	2.26	2.30	2.30	2.35	2.30	2.35	2.19	2.25	1.99	2.05
+06/06/19	2.28	2.32	2.30	2.35	2.28	2.33	2.16	2.22	1.97	2.03
+06/07/19	2.26	2.30	2.28	2.33	2.23	2.28	2.10	2.16	1.92	1.98
+
+
+U.S. Crude Oil First Purchase Price (Dollars per Barrel)
+Decade	Year-0	Year-1	Year-2	Year-3	Year-4	Year-5	Year-6	Year-7	Year-8	Year-9
+  1850's										16.00
+  1860's	9.59	0.49	1.05	3.15	8.06	6.59	3.74	2.41	3.62	5.64
+  1870's	3.86	4.34	3.64	1.83	1.17	1.35	2.52	2.38	1.17	0.86
+  1880's	0.94	0.92	0.78	1.10	0.85	0.88	0.71	0.67	0.65	0.77
+  1890's	0.77	0.56	0.51	0.60	0.72	1.09	0.96	0.68	0.80	1.13
+  1900's	1.19	0.96	0.80	0.94	0.86	0.62	0.73	0.72	0.72	0.70
+  1910's	0.61	0.61	0.74	0.95	0.81	0.64	1.10	1.56	1.98	2.01
+
