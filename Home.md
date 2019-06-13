@@ -255,3 +255,48 @@ OBS.	TOWN	TOWN#	TRACT	LON	LAT	MEDV	CMEDV	CRIM	ZN	INDUS	CHAS	NOX	RM	AGE	DIS	RAD	T
 252	Framingham	42	3838	-71.243500	42.198200	24.8	24.8	0.21409	22.0	5.86	0	0.431	6.438	8.9	7.3967	7	330	19.1	377.07	3.59
 253	Framingham	42	3839	-71.268500	42.193500	29.6	29.6	0.08221	22.0	5.86	0	0.431	6.957	6.8	8.9067	7	330	19.1	386.09	3.53
 254	Framingham	42	3840	-71.280700	42.172700	42.8	42.8	0.36894	22.0	5.86	0	0.431	8.259	8.4	8.9067	7	330	19.1	396.90	3.54
+
+
+
+ Academic Performance Index scores, high schools in Orange County had an
+overall API score of 801 in 2008 and 810 for 2009. The statewide performance goal for
+schools to aspire to is 800, and Orange County schools have collectively met the target.
+In 2009, high schools in Irvine (878), Los Alamitos (870), Laguna Beach (850), Capistrano
+(837), Saddleback (833), Brea-Olinda (820), Fullerton (814) Placentia-Yorba Linda (812),
+Huntington Beach (809), Newport Mesa (808), and Tustin (805) 
+
+Management $101,226
+Business and Financial Operations $61,136
+Computer and Mathematical $74,131
+Architecture and Engineering $75,229
+Life, Physical, and Social Sciences $60,985
+Community and Social Services $46,331
+Legal $96,066
+Education, Training, and Library $54,535
+Arts, Design, Entertainment, Sports, and Media $45,305
+Healthcare Practitioners and Technical $68,696
+Healthcare Support $26,048
+Protective Service $30,392
+Food Preparation and Serving Related $18,465
+Building and Grounds Cleaning and Maintenance $21,129
+Personal Care and Service $21,641
+Sales and Related $29,636
+Office and Administrative Support $33,322
+Farming, Fishing, and Forestry $21,706
+Construction and Extraction $44,196
+Installation, Maintenance, and Repair $41,541
+Production Occupations $26,043
+Transportation and Material Moving $23,960
+
+
+
+
+implementing mature IT governance  planning and operating processes  including CPIC  security  enterprise architecture  IT system life cycle management and program management.,7.859000,7.864000,4.230000,3.810000,3.740000,0.911000,4.049000,4.124000,3.319000,Planning and Budgeting
+012-18-03-00-02-3325-00,Department of Labor,Occupational Safety and Health Administration,OSHA - Architecture Support,Develop and maintain OSHA's target EA and Implementation Plan and other related documents and deployment.,0.257000,0.263000,0.430000,0.000000,0.000000,0.000000,0.257000,0.263000,0.430000,Planning and Budgeting
+012-19-03-00-02-3375-00,Department of Labor,Mine Safety and Health Administration ,MSHA - Enterprise Architecture/Planning and Control,This investment funds MSHA's Enterprise Architecture governance activities which incorporate IT Capital Planning  Project Management  Investment Control and MSHA's Information System Security Office.,1.287000,3.292000,1.419000,0.000000,0.000000,0.000000,1.287000,3.292000,1.419000,Controls and Oversight
+012-20-03-00-02-3035-00,Department of Labor,Bureau of Labor Statistics ,BLS - Technology Management & Strategic Activities,Coordinates internal IT training  manages IT support service contracts  implements the e-Gov and IT Capital Planning initiatives with DOL  and provides policy support and guidance on strategic and management initiatives and EA activities.,4.428000,6.333000,6.404000,0.000000,0.000000,0.000000,4.428000,6.333000,6.404000,General Government [CA]
+012-20-03-00-02-3090-00,Department of Labor,Bureau of Labor Statistics ,BLS - Planning and Control Activities,This investment provides the BLS EA governance & IT management oversight  including Capital Planning & Project Management. It includes the BLS IT Security Office which ensures that an appropriate level of security is maintained.,4.165000,4.481000,4.532000,2.082000,2.240000,2.266000,2.083000,2.241000,2.266000,General Government [CA]
+012-20-03-00-02-3430-00,Department of Labor,Bureau of Labor Statistics ,BLS - Product Research and Certification Activities,Facilitates evaluation and certification of products meeting common user and program requirements  eliminating redundancy and promoting re-use.  Also maintains a shared BLS test facility.,0.712000,0.766000,0.775000,0.000000,0.000000,0.000000,0.712000,0.766000,0.775000,General Government [CA]
+012-25-03-00-01-3205-00,Department of Labor,Departmental Management ,OASAM - DOL-Document Management/Records Management (DM/RM),To establish an enterprise-wide electronic record and document management system. To efficiently and effectively manage mission critical information and records in compliance with the Federal Records Act  NARA guidance  E-Gov Act  and the E-Records PPI.,0.189000,1.277000,8.004000,0.189000,1.277000,7.354000,0.000000,0.000000,0.650000,Document Management
+012-2
+
